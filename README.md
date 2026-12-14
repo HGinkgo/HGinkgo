@@ -11,6 +11,7 @@
 | Project | Description |
 | --- | --- |
 | [LLM-Serve](https://github.com/HGinkgo/LLM-Serve) | A single-node LLM inference runtime exploring Paged KV Cache, continuous batching, chunked prefill, admission control, CUDA Graph, speculative decoding, AWQ quantization, and experimental dual-GPU Prefill/Decode separation with shared-KV transport. |
+| [EchoBench](https://github.com/HGinkgo/EchoBench) | A production-traffic recorder, replay, and benchmarking tool for vLLM and SGLang, with multi-turn agent, tool-call, multimodal, and controlled prefix-cache workloads. |
 | [HunyuanOCR-ncnn](https://github.com/HGinkgo/HunyuanOCR-ncnn) | A pure C++17 runtime for HunyuanOCR 1.5 using pnnx and ncnn, with dynamic vision input, KV-cache decoding, JSONL batching, CPU/Vulkan backends, and dimension-aware GEMM/GEMV routing. See the [public technical report](https://github.com/Tencent/ncnn/discussions/6808). |
 | [SeedVR2-ncnn](https://github.com/HGinkgo/SeedVR2-ncnn) | Completed C++/ncnn/Vulkan implementation of SeedVR2 for image and video enhancement, including custom operators, staged graph execution, and fixed-shape GPU validation. See the [public technical report](https://github.com/Tencent/ncnn/discussions/7004). |
 | [LLM-Kernels](https://github.com/HGinkgo/LLM-Kernels) | CUDA and Triton implementations of LLM inference operators with correctness tests, benchmarks, profiling, and optimization notes. |
