@@ -2,7 +2,7 @@
 
 M.S. student at UESTC and AI Infra Intern at Enflame Technology&nbsp;<a href="https://www.enflame-tech.com/"><img src="./assets/enflame-logo.svg" height="20" alt="Enflame Technology logo"></a>.
 
-I work on LLM inference engines, focusing on runtime, serving, parallel inference, KV cache, and performance optimization. I'm also interested in RL infrastructure and agentic RL.
+I focus on LLM inference and agentic RL.
 
 ## Open Source Contributions
 
