@@ -1,27 +1,37 @@
 # Hi, I'm Pengfei He 👋
 
-<p align="justify">I am an M.S. student at the University of Electronic Science and Technology of China (UESTC), focused on LLM inference systems. I am currently an <strong>AI Infra Intern at Enflame Technology</strong>&nbsp;<a href="https://www.enflame-tech.com/"><img src="./assets/enflame-logo.svg" height="20" alt="Enflame Technology logo"></a>.</p>
+M.S. student at UESTC and AI Infra Intern at Enflame Technology&nbsp;<a href="https://www.enflame-tech.com/"><img src="./assets/enflame-logo.svg" height="20" alt="Enflame Technology logo"></a>.
 
-## Work Focus
-
-<p align="justify"><strong>LLM inference engine development</strong>, focused on runtime execution, serving, parallel inference, and performance optimization, with growing interests in RL infrastructure and agentic RL.</p>
-
-## Selected Projects
-
-| Project | Description |
-| --- | --- |
-| [LLM-Serve](https://github.com/HGinkgo/LLM-Serve) | A single-node LLM inference runtime exploring Paged KV Cache, continuous batching, chunked prefill, admission control, CUDA Graph, speculative decoding, AWQ quantization, and experimental dual-GPU Prefill/Decode separation with shared-KV transport. |
-| [EchoBench](https://github.com/HGinkgo/EchoBench) | A production-traffic recorder, replay, and benchmarking tool for vLLM and SGLang, with multi-turn agent, tool-call, multimodal, and controlled prefix-cache workloads. |
-| [HunyuanOCR-ncnn](https://github.com/HGinkgo/HunyuanOCR-ncnn) | A pure C++17 runtime for HunyuanOCR 1.5 using pnnx and ncnn, with dynamic vision input, KV-cache decoding, JSONL batching, CPU/Vulkan backends, and dimension-aware GEMM/GEMV routing. See the [public technical report](https://github.com/Tencent/ncnn/discussions/6808). |
-| [SeedVR2-ncnn](https://github.com/HGinkgo/SeedVR2-ncnn) | Completed C++/ncnn/Vulkan implementation of SeedVR2 for image and video enhancement, including custom operators, staged graph execution, and fixed-shape GPU validation. See the [public technical report](https://github.com/Tencent/ncnn/discussions/7004). |
-| [LLM-Kernels](https://github.com/HGinkgo/LLM-Kernels) | CUDA and Triton implementations of LLM inference operators with correctness tests, benchmarks, profiling, and optimization notes. |
-| [riscv-memcpy-memset-opt](https://github.com/HGinkgo/riscv-memcpy-memset-opt) | RV64GC `memcpy` and `memset` optimizations using scalar unrolling, RVV 1.0, and Zicboz. |
+I work on LLM inference engines, focusing on runtime, serving, parallel inference, KV cache, and performance optimization. I'm also interested in RL infrastructure and agentic RL.
 
 ## Open Source Contributions
 
-| Community | Contributions |
-| --- | --- |
-| [sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL) | Merged [PR #210](https://github.com/flagos-ai/sglang-plugin-FL/pull/210), adding SGLang 0.5.18 compatibility for the Enflame GCU backend. |
-| [Mooncake](https://github.com/kvcache-ai/Mooncake) | Contributed Mooncake Store allocator benchmarking work, including a [merged fragmentation benchmark](https://github.com/kvcache-ai/Mooncake/pull/2340). |
-| [InfiniTensor](https://github.com/InfiniTensor) | Submitted MXFP8/NVFP4 quantization and dequantization implementations to [Learning-CUDA](https://github.com/InfiniTensor/Learning-CUDA), including CPU references and GPU kernels ([PR #82](https://github.com/InfiniTensor/Learning-CUDA/pull/82)). |
-| [ncnn](https://github.com/Tencent/ncnn) | Developed [HunyuanOCR-ncnn](https://github.com/HGinkgo/HunyuanOCR-ncnn) and [SeedVR2-ncnn](https://github.com/HGinkgo/SeedVR2-ncnn), community implementations for deploying Tencent models through the pnnx/ncnn toolchain. See the [HunyuanOCR report](https://github.com/Tencent/ncnn/discussions/6808) and [SeedVR2 report](https://github.com/Tencent/ncnn/discussions/7004). |
+**[sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL)**
+- Added SGLang 0.5.18 compatibility for the Enflame GCU backend. [#210](https://github.com/flagos-ai/sglang-plugin-FL/pull/210)
+
+**[AReno](https://github.com/inclusionAI/AReno)**
+- Shared prompt KV across rollout samples to reduce repeated prefill and memory usage. [#702](https://github.com/inclusionAI/AReno/pull/702)
+- Added a Gymnasium interface for multi-turn rollouts. [#706](https://github.com/inclusionAI/AReno/pull/706)
+- Fused vocabulary projection and log-probability computation to reduce training memory usage. [#701](https://github.com/inclusionAI/AReno/pull/701)
+
+**[Mooncake](https://github.com/kvcache-ai/Mooncake)**
+- Added a fragmentation benchmark for the Mooncake Store memory allocator. [#2340](https://github.com/kvcache-ai/Mooncake/pull/2340)
+
+**[InfiniTensor / Learning-CUDA](https://github.com/InfiniTensor/Learning-CUDA)**
+- Implemented MXFP8/NVFP4 quantization and dequantization, with CPU references and GPU kernels. [#82](https://github.com/InfiniTensor/Learning-CUDA/pull/82)
+
+## Selected Projects
+
+- **[LLM-Serve](https://github.com/HGinkgo/LLM-Serve)**\
+  A single-node LLM inference runtime with paged KV cache, continuous batching, and experimental prefill/decode separation.
+
+- **[EchoBench](https://github.com/HGinkgo/EchoBench)**\
+  Request recording, replay, and benchmarking for vLLM and SGLang, including multi-turn and controlled prefix-cache workloads.
+
+- **[SeedVR2-ncnn](https://github.com/HGinkgo/SeedVR2-ncnn)**\
+  C++/ncnn/Vulkan inference for image and video enhancement, with custom Vulkan operators and DiT memory optimizations. [Technical report](https://github.com/Tencent/ncnn/discussions/7004)
+
+- **[HunyuanOCR-ncnn](https://github.com/HGinkgo/HunyuanOCR-ncnn)**\
+  C++/ncnn inference for HunyuanOCR 1.5, supporting CPU and Vulkan backends. [Technical report](https://github.com/Tencent/ncnn/discussions/6808)
+
+More projects · [LLM-Kernels](https://github.com/HGinkgo/LLM-Kernels) · [RISC-V memcpy/memset](https://github.com/HGinkgo/riscv-memcpy-memset-opt)
