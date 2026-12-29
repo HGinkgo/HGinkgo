@@ -6,22 +6,22 @@ I focus on LLM inference and agentic RL.
 
 ## Open Source Contributions
 
+**[AReno](https://github.com/inclusionAI/AReno)**
+- Shared prompt KV across rollout samples to reduce repeated prefill and memory usage. [#702](https://github.com/inclusionAI/AReno/pull/702)
+- Fused vocabulary projection and log-probability computation to reduce training memory usage. [#701](https://github.com/inclusionAI/AReno/pull/701)
+- Added a Gymnasium interface for multi-turn rollouts. [#706](https://github.com/inclusionAI/AReno/pull/706)
+
 **[sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL)**
 - Added SGLang 0.5.18 compatibility for the Enflame GCU backend. [#210](https://github.com/flagos-ai/sglang-plugin-FL/pull/210)
 
-**[kvcached](https://github.com/ovg-project/kvcached)**
-- Fixed a SGLang 0.5.15 scheduler crash during idle Mamba checks and added cross-version regression tests. [#806](https://github.com/ovg-project/kvcached/pull/806)
-
-**[AReno](https://github.com/inclusionAI/AReno)**
-- Shared prompt KV across rollout samples to reduce repeated prefill and memory usage. [#702](https://github.com/inclusionAI/AReno/pull/702)
-- Added a Gymnasium interface for multi-turn rollouts. [#706](https://github.com/inclusionAI/AReno/pull/706)
-- Fused vocabulary projection and log-probability computation to reduce training memory usage. [#701](https://github.com/inclusionAI/AReno/pull/701)
+**[InfiniTensor / Learning-CUDA](https://github.com/InfiniTensor/Learning-CUDA)**
+- Implemented MXFP8/NVFP4 quantization and dequantization, with CPU references and GPU kernels. [#82](https://github.com/InfiniTensor/Learning-CUDA/pull/82)
 
 **[Mooncake](https://github.com/kvcache-ai/Mooncake)**
 - Added a fragmentation benchmark for the Mooncake Store memory allocator. [#2340](https://github.com/kvcache-ai/Mooncake/pull/2340)
 
-**[InfiniTensor / Learning-CUDA](https://github.com/InfiniTensor/Learning-CUDA)**
-- Implemented MXFP8/NVFP4 quantization and dequantization, with CPU references and GPU kernels. [#82](https://github.com/InfiniTensor/Learning-CUDA/pull/82)
+**[kvcached](https://github.com/ovg-project/kvcached)**
+- Fixed a SGLang 0.5.15 scheduler crash during idle Mamba checks and added cross-version regression tests. [#806](https://github.com/ovg-project/kvcached/pull/806)
 
 ## Selected Projects
 
