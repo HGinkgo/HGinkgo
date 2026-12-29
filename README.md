@@ -9,6 +9,9 @@ I focus on LLM inference and agentic RL.
 **[sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL)**
 - Added SGLang 0.5.18 compatibility for the Enflame GCU backend. [#210](https://github.com/flagos-ai/sglang-plugin-FL/pull/210)
 
+**[kvcached](https://github.com/ovg-project/kvcached)**
+- Fixed a SGLang 0.5.15 scheduler crash during idle Mamba checks and added cross-version regression tests. [#806](https://github.com/ovg-project/kvcached/pull/806)
+
 **[AReno](https://github.com/inclusionAI/AReno)**
 - Shared prompt KV across rollout samples to reduce repeated prefill and memory usage. [#702](https://github.com/inclusionAI/AReno/pull/702)
 - Added a Gymnasium interface for multi-turn rollouts. [#706](https://github.com/inclusionAI/AReno/pull/706)
